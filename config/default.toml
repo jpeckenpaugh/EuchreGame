@@ -1,0 +1,7 @@
+[game]
+target_score = 10
+seed = 42
+
+[server]
+host = "127.0.0.1"
+port = 4173

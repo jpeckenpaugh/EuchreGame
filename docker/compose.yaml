@@ -1,0 +1,8 @@
+services:
+  euchre-game:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ../config:/app/config:ro
+    command: ["uv", "run", "pytest", "-v"]
